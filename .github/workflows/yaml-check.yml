@@ -7,12 +7,12 @@ on:
 jobs:
   lint:
     runs-on: ubuntu-latest
-    steps: 
+    steps:
       - name: checkout code
         uses: actions/checkout@v4
       - name: install yamllint
         run: pip install yamllint
       - name: lint every yaml file
-        run: yamllint -d relaxed . 
+        run: yamllint -d relaxed .
       - name: validate compose file
         run: docker compose config
