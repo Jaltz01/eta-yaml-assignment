@@ -24,3 +24,9 @@ services:
       - front-net
       - back-net
   web: {image: "nginx:1.27", ports: ["8080:80"], depends_on: [api], networks: [front-net]}
+volumes:
+  dbdata:
+
+networks:
+  front-net:
+  back-net:

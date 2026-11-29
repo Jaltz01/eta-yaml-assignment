@@ -19,9 +19,8 @@ courses:
   - Advanced JavaScript - completed "true" - score: 90
   - Web Development with HTML and CSS - completed "true" - score: 88
 
-goals:  |  
+goals: |
   - Learn Python  "i like to learn new things"
   - Learn JavaScript  "I enjoy learning programming"
   - Learn HTML  "I want to build better websites"
   - Learn CSS  "I want to make websites look better"
-
